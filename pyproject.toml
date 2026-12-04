@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "terminalx"
+version = "1.0.0"
+description = "A powerful Python library for creating colorful, interactive, and animated terminal applications."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = [
+    "pyfiglet"
+]
