@@ -8,7 +8,7 @@ TerminalX makes terminal development more enjoyable by providing colorful text, 
 
 ## Features
 
-TerminalX 0.9.0 includes:
+TerminalX 1.0.0 includes:
 
 - **Colors:** Named colors, HEX colors, RGB colors, and text styles.
 - **Gradients:** Gradient text, rainbow text, and color blending.
